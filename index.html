@@ -4419,7 +4419,7 @@ return orthographicDepthToViewZ(depth,cameraNear,cameraFar);
 <div style="color:#ffb3da;font:15px system-ui">Some feelings cannot fit in one language,<br>so I wrote it in every language — for you, Sandhya 🌸</div>
 <button id="apex-start" style="margin-top:10px;background:linear-gradient(135deg,#ff5fae,#ff2e93);color:#fff;border:none;border-radius:999px;padding:16px 42px;font:600 18px system-ui;box-shadow:0 6px 32px rgba(255,46,147,.55)">Tap to begin</button>
 </div>
-<div id="apex-words" style="position:fixed;top:22px;left:16px;right:16px;z-index:9998;text-align:center;pointer-events:none;font-family:Georgia,serif;font-style:italic;font-size:20px;line-height:1.45;color:#ffe3f2;text-shadow:0 0 10px #ff7ac0,0 0 28px rgba(255,46,147,.75);opacity:0;transition:opacity 1.6s ease">Sandhya, if I could give you one thing,<br>I would give you my eyes — so you could see<br>how beautiful you are to me. 🌸</div>
+<div id="apex-words" style="position:fixed;top:22px;left:16px;right:16px;z-index:9998;text-align:center;pointer-events:none;font-family:Georgia,serif;font-style:italic;font-size:21px;line-height:1.5;color:#ffe3f2;text-shadow:0 0 10px #ff7ac0,0 0 28px rgba(255,46,147,.75);opacity:0;transition:opacity 1.6s ease">Sandhya, if I could give you one thing,<br>I would give you my eyes — so you could see<br>how beautiful you are to me. 🌸</div>
 <style id="apex-mobile-ui">
 html,body{overscroll-behavior:none;touch-action:none}
 canvas{touch-action:none!important}
@@ -4484,7 +4484,7 @@ document.addEventListener('pointerdown',function(e){
 });
 setInterval(function(){heart(Math.random()*innerWidth,innerHeight-40,12+Math.random()*14,innerHeight*0.55);},2600);
 </script>
-<div id="apex-count" style="position:fixed;left:12px;top:calc(12px + env(safe-area-inset-top));z-index:9996;color:#ffb3da;font:12px system-ui;text-shadow:0 0 8px rgba(255,80,170,.8);pointer-events:none"></div>
+<div id="apex-count" style="position:fixed;left:12px;top:calc(44px + env(safe-area-inset-top));z-index:9996;color:#ffd7ec;font:600 13px system-ui;background:rgba(20,10,25,.55);padding:6px 10px;border-radius:999px;border:1px solid rgba(255,150,200,.45);text-shadow:0 0 8px rgba(255,80,170,.8);pointer-events:none"></div>
 <script id="apex-mine-js">
 // show question after bloom + lines
 var apexStartBtn=document.getElementById('apex-start');
@@ -4504,10 +4504,18 @@ apexStartBtn.addEventListener('click',function(){
     var data=new Uint8Array(an.frequencyBinCount),root=document.getElementById('root');
     (function pulse(){requestAnimationFrame(pulse);an.getByteFrequencyData(data);
       var bass=(data[2]+data[3]+data[4]+data[5])/4;
-      if(root)root.style.filter='brightness('+(1+bass/420)+') saturate('+(1+bass/600)+')';
+      if(root)root.style.filter='brightness('+(1.08+bass/260)+') saturate('+(1.15+bass/380)+') drop-shadow(0 0 '+(bass/6)+'px rgba(255,80,180,.55))';
     })();
   }catch(e){}
 });
 </script>
+<div id="apex-codebox" style="position:fixed;right:10px;top:calc(44px + env(safe-area-inset-top));z-index:9996;width:150px;background:rgba(8,4,14,.72);border:1px solid rgba(255,150,200,.4);border-radius:10px;padding:8px 10px;font:10px/1.55 ui-monospace,Menlo,monospace;color:#ffb3da;pointer-events:none;backdrop-filter:blur(8px)">
+<div style="color:#8be9c9">love.py</div>
+<div><span style="color:#ff7ac0">for</span> lang <span style="color:#ff7ac0">in</span> languages:</div>
+<div>&nbsp;&nbsp;write(<span style="color:#ffe3a3">"I love you"</span>)</div>
+<div>&nbsp;&nbsp;bloom(flower)</div>
+<div>glow += beat 💗</div>
+<div><span style="color:#ff7ac0">forever</span> = Sandhya</div>
+</div>
 </body>
 </html>
